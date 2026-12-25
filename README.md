@@ -1,3 +1,94 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# DreamBooth Extension for Automatic1111: Setup and Tutorials
+
+**Train Stable Diffusion 1.5 on your own face inside the Automatic1111 Web UI. The extension by d8ahazard is no longer maintained, and these tutorials show versions that work.**
+
+<a href="https://www.patreon.com/posts/84773926"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Automatic1111 DreamBooth Extension: Windows Auto Installer Bat Files"></a>
+<a href="https://furkangozukara.com/apps/automatic1111-dreambooth-extension-windows-auto-installer-bat-files/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=g0wXIcRhkJk"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Automatic1111 DreamBooth Extension: Windows Auto Installer Bat Files](https://www.patreon.com/posts/84773926)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [d8ahazard/sd_dreambooth_extension](https://github.com/d8ahazard/sd_dreambooth_extension)
+
+This extension by d8ahazard adds DreamBooth training to the Automatic1111 Web UI. With a few photos you can teach a Stable Diffusion model a person, an object or a style.
+
+Development has stopped and the newest version broke in October 2023. The SECourses batch files therefore install older versions of the Web UI and the extension that work together. For new training we recommend Kohya or Musubi Tuner.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=g0wXIcRhkJk"><img src="https://img.youtube.com/vi/g0wXIcRhkJk/maxresdefault.jpg" width="100%" alt="Skip the Photo Studio: Make Studio-Quality Images of Yourself With DreamBooth (2023)"></a><br><a href="https://www.youtube.com/watch?v=g0wXIcRhkJk"><b>Skip the Photo Studio: Make Studio-Quality Images of Yourself With DreamBooth (2023)</b></a><br><a href="https://furkangozukara.com/videos/skip-the-photo-studio-make-studio-quality-images-of-yourself-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Bdl-jWR3Ukc"><img src="https://img.youtube.com/vi/Bdl-jWR3Ukc/maxresdefault.jpg" width="100%" alt="Teach Stable Diffusion Your Own Face With Just 12 Photos: DreamBooth Guide (Automatic1111, 2023)"></a><br><a href="https://www.youtube.com/watch?v=Bdl-jWR3Ukc"><b>Teach Stable Diffusion Your Own Face With Just 12 Photos: DreamBooth Guide (Automatic1111, 2023)</b></a><br><a href="https://furkangozukara.com/videos/zero-to-hero-stable-diffusion-dreambooth-tutorial-by-using/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=a8WESfPwlYw"><img src="https://img.youtube.com/vi/a8WESfPwlYw/maxresdefault.jpg" width="100%" alt="Train SD 1.5 DreamBooth Models in the Cloud: Working Automatic1111 Setup on RunPod RTX 3090 (2023)"></a><br><a href="https://www.youtube.com/watch?v=a8WESfPwlYw"><b>Train SD 1.5 DreamBooth Models in the Cloud: Working Automatic1111 Setup on RunPod RTX 3090 (2023)</b></a><br><a href="https://furkangozukara.com/videos/train-sd-1-5-dreambooth-models-in-the-cloud-working-automatic1111/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=MOVEcvn5h-0"><img src="https://img.youtube.com/vi/MOVEcvn5h-0/maxresdefault.jpg" width="100%" alt="Automatic DreamBooth Installer for RunPod: Automatic1111, CUDA, cuDNN Upgraded in 2 Scripts (2023)"></a><br><a href="https://www.youtube.com/watch?v=MOVEcvn5h-0"><b>Automatic DreamBooth Installer for RunPod: Automatic1111, CUDA, cuDNN Upgraded in 2 Scripts (2023)</b></a><br><a href="https://furkangozukara.com/videos/automatic-dreambooth-installer-for-runpod-automatic1111-cuda-cudnn/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=pom3nQejaTs"><img src="https://img.youtube.com/vi/pom3nQejaTs/maxresdefault.jpg" width="100%" alt="DreamBooth Extension Won&#x27;t Install? The Manual Fix for Automatic1111 Web UI on PC (2023)"></a><br><a href="https://www.youtube.com/watch?v=pom3nQejaTs"><b>DreamBooth Extension Won&#x27;t Install? The Manual Fix for Automatic1111 Web UI on PC (2023)</b></a><br><a href="https://furkangozukara.com/videos/how-to-install-new-dreambooth-torch-2-on-automatic1111-web-ui-pc-for/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=sRdtVanSRl4"><img src="https://img.youtube.com/vi/sRdtVanSRl4/maxresdefault.jpg" width="100%" alt="I Trained My Face 10 Times With 10 DreamBooth Settings: Which One Wins? (Stable Diffusion, 2023)"></a><br><a href="https://www.youtube.com/watch?v=sRdtVanSRl4"><b>I Trained My Face 10 Times With 10 DreamBooth Settings: Which One Wins? (Stable Diffusion, 2023)</b></a><br><a href="https://furkangozukara.com/videos/epic-web-ui-dreambooth-update-new-best-settings-10-stable-diffusion/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+<details><summary><b>More related videos (4)</b></summary>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Tb4IYIYm4os"><img src="https://img.youtube.com/vi/Tb4IYIYm4os/maxresdefault.jpg" width="100%" alt="The DreamBooth Paper Uses 200 Regularization Images per Photo. My Sweet Spot Was Far Lower (2023)"></a><br><a href="https://www.youtube.com/watch?v=Tb4IYIYm4os"><b>The DreamBooth Paper Uses 200 Regularization Images per Photo. My Sweet Spot Was Far Lower (2023)</b></a><br><a href="https://furkangozukara.com/videos/automatic1111-stable-diffusion-dreambooth-guide-optimal/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=KwxNcGhHuLY"><img src="https://img.youtube.com/vi/KwxNcGhHuLY/maxresdefault.jpg" width="100%" alt="DreamBooth Learned My Face Much Faster After the January 2023 Update (Automatic1111 Settings)"></a><br><a href="https://www.youtube.com/watch?v=KwxNcGhHuLY"><b>DreamBooth Learned My Face Much Faster After the January 2023 Update (Automatic1111 Settings)</b></a><br><a href="https://furkangozukara.com/videos/dreambooth-got-buffed-22-january-update-much-better-success-train/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=s25hcW4zq4M"><img src="https://img.youtube.com/vi/s25hcW4zq4M/maxresdefault.jpg" width="100%" alt="Your DreamBooth Face Looks Bad on SD 1.5? Inject It Into a Photorealistic Model (Automatic1111 2023)"></a><br><a href="https://www.youtube.com/watch?v=s25hcW4zq4M"><b>Your DreamBooth Face Looks Bad on SD 1.5? Inject It Into a Photorealistic Model (Automatic1111 2023)</b></a><br><a href="https://furkangozukara.com/videos/how-to-inject-your-trained-subject-e-g-your-face-into-any-custom/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=O01BrQwOd-Q"><img src="https://img.youtube.com/vi/O01BrQwOd-Q/maxresdefault.jpg" width="100%" alt="DreamBooth Training Broke After the Automatic1111 Update? The CUDA 11.6 Downgrade Fix (2023)"></a><br><a href="https://www.youtube.com/watch?v=O01BrQwOd-Q"><b>DreamBooth Training Broke After the Automatic1111 Update? The CUDA 11.6 Downgrade Fix (2023)</b></a><br><a href="https://furkangozukara.com/videos/8-gb-lora-training-fix-cuda-xformers-for-dreambooth-and-textual/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+</details>
+
+## 📖 Guides on furkangozukara.com
+
+- [Automatic1111 DreamBooth Extension: Windows Auto Installer Bat Files](https://furkangozukara.com/apps/automatic1111-dreambooth-extension-windows-auto-installer-bat-files/): Automatic1111 and DreamBooth extension auto installer bat files for Windows that pin older working versions, since the extension broke in October 2023.
+- [SD 1.5 & SDXL DreamBooth and LoRA Training: Full Newbie Workflow](https://furkangozukara.com/apps/sd-1-5-sdxl-dreambooth-and-lora-training-full-newbie-workflow/): Stable Diffusion training workflow for newbies, built from 120+ SDXL and 70+ SD 1.5 trainings: Kohya, regularization images and ADetailer.
+- [How to Train a LoRA on a Low VRAM GPU (6 GB and 8 GB)](https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/): Train LoRA on low VRAM GPU cards with 6 GB or 8 GB. See which models and trainers fit, how block swap and FP8 cut VRAM, and how to free VRAM before you start.
+- [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/): Train your own LoRAs and full checkpoints (FLUX, Qwen Image, Wan, SDXL, SD 1.5): 1-click trainer installers, the best configs, full tutorials and our training research.
+- [AI Model Training Tutorials: LoRA, DreamBooth & Fine-Tuning (Kohya, OneTrainer)](https://furkangozukara.com/playlists/master-stable-diffusion-dreambooth/): Train AI image and video models on your own photos: LoRA training, DreamBooth and full fine-tuning for Stable Diffusion, SDXL, FLUX, Qwen Image, Wan and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Automatic1111 DreamBooth Extension RunPod Auto Installer Script](https://www.patreon.com/posts/84716845)**: Automatic1111 Web UI DreamBooth extension installer for RunPod using older working versions; it downloads Realistic Vision 5.1, SD 1.5 and the best VAE. ([guide](https://furkangozukara.com/apps/automatic1111-dreambooth-extension-runpod-auto-installer-script/))
+- **[Kohya FLUX Fine Tuning / DreamBooth Training Tutorial: Windows & Cloud](https://www.patreon.com/posts/112099700)**: Kohya FLUX full fine tuning / DreamBooth trains full checkpoints with configs for GPUs with as low as 8 GB VRAM, all using Torch Compile on Windows and Linux. ([guide](https://furkangozukara.com/apps/kohya-flux-fine-tuning-dreambooth-training-tutorial-windows-cloud/))
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+
+## ❓ Questions and answers
+
+**Does the Automatic1111 DreamBooth extension still work?**
+
+Only with older versions of the Web UI and the extension. The [installer files on Patreon](https://www.patreon.com/posts/84773926) set up a pair that works on Windows.
+
+**What should I use instead of the DreamBooth extension?**
+
+The [Kohya training post](https://www.patreon.com/posts/112099700) covers full DreamBooth training for FLUX and SDXL with ready configs.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Dreambooth Extension for Stable-Diffusion-WebUI
 
 This is a WIP port
