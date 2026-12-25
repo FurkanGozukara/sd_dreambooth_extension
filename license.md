@@ -1,3 +1,17 @@
+## SECourses notice
+
+SECourses keeps this copy for its Patreon members. The SECourses installers, presets, downloads and support for it come with the
+related Patreon post:
+https://www.patreon.com/posts/84773926
+
+For any question about using them, ask through the About page:
+https://furkangozukara.com/about/
+
+The code of the original project (https://github.com/d8ahazard/sd_dreambooth_extension)
+stays under the original text below, which is unchanged.
+
+---
+
 No-Commercial License with Limited Commercial Use
 
 Copyright (c) [2023] [d8ahazard]
